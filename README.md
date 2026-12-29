@@ -2,7 +2,6 @@
 
 A tiny telnet bulletin board. One C file, no dependencies.
 
-
 ```
 $ cc -O2 -o bbs bbs.c
 $ ./bbs 2323
