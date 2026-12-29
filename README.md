@@ -2,7 +2,6 @@
 
 A tiny telnet bulletin board. One C file, no dependencies.
 
-**Site:** https://obsidianepoxy.github.io/bbs/
 
 ```
 $ cc -O2 -o bbs bbs.c
